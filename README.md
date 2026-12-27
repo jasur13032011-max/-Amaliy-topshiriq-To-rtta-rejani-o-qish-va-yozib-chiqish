@@ -1,0 +1,1 @@
+# -Amaliy-topshiriq-To-rtta-rejani-o-qish-va-yozib-chiqish
